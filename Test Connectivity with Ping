@@ -1,0 +1,10 @@
+Go to Command Prompt
+Type ping -t 8.8.8.8 
+You can replace the four 8's with 1.1.1.1 or with your IP Address
+Wait for at least 30 seconds
+Then press CTRL C
+Terms to remember
+ping - Packet Internet Groper
+-t lets the testing continue indefinitely until you stop it
+8.8.8.8 is to test your connectivity against Google's cloud server or the internet
+1.1.1.1 is for the Cloudflare server
