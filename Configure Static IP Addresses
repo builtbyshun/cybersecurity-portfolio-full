@@ -1,0 +1,16 @@
+Before you start with the process, you first have to know a few terms
+DHCP - Dynamic Host Configuration Protocol
+What it means - 
+IP Address - Internet Protocol Address
+What it means - the unique identifying address of each device
+Configuration - setting up or changing
+How To Configure A Static IP Address
+Go to Settings
+Find Network and WiFi
+Go to your WiFi
+Look for DHCP
+Set it to Manual
+That's how you configure a Static IP Address
+From Automatic to Manual
+Static means it doesn't change
+If you set it to Automatic, the IP Address will change according to the country and exact location of the device
