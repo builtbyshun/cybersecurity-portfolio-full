@@ -1,0 +1,7 @@
+First, you have to know the following terms:
+Physical Address - MAC Address - 12 characters grouped by pairs and seperated by hyphens - 
+Address of the WiFi, Ethernet, or bluetooth you are using. Each of them have their own separate MAC address.
+Internet Address -   composed of numbers separated by dots - location of the device (eg. PC) you are using 
+To verify the MAC address table:
+Type in arp -a on the command prompt and hit Enter
+You will see the columns named Physical Address, Internet Address, and Type
